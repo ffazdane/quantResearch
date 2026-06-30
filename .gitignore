@@ -1,0 +1,24 @@
+# ── Secrets / credentials (never commit) ────────────────────────────
+.env
+.env.*
+*.env
+secrets.json
+*.key
+*.pem
+*.pfx
+netlify.env
+
+# ── Netlify local state ─────────────────────────────────────────────
+.netlify/
+
+# ── Python ──────────────────────────────────────────────────────────
+.venv/
+__pycache__/
+*.pyc
+
+# ── ML caches / large artifacts ─────────────────────────────────────
+ML_Data/cache/
+
+# ── OS / editor cruft ───────────────────────────────────────────────
+Thumbs.db
+.DS_Store

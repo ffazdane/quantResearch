@@ -1,0 +1,11 @@
+# Netlify site configuration
+# Site-wide password protection via the `auth` Edge Function (Basic Auth).
+# The password is supplied at runtime through the SITE_PASSWORD environment
+# variable — it is never stored in this file or the repository.
+
+[build]
+  publish = "."
+
+[[edge_functions]]
+  path = "/*"
+  function = "auth"

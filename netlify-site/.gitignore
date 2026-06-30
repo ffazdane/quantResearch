@@ -1,0 +1,10 @@
+# Local Netlify folder
+.netlify
+
+# Secrets / credentials (never commit)
+.env
+.env.*
+*.env
+secrets.json
+*.key
+*.pem
